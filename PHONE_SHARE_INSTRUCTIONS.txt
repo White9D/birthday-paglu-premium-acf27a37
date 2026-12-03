@@ -1,0 +1,17 @@
+How to make this work on someone else's phone:
+
+1. Put the whole Birthday-Paglu-Premium folder in one place.
+2. Double-click start_server.bat
+3. Keep the computer on and connected to the same Wi-Fi network.
+4. On the phone, open browser and go to:
+   http://<computer-ip-address>:8000/Birthday-Paglu-Premium/index.html
+
+Example:
+   http://192.168.1.25:8000/Birthday-Paglu-Premium/index.html
+
+Important:
+- Do not open index.html directly from a file manager on phone.
+- Use a browser with the local server URL.
+- The page and media files must stay together in the same folder.
+
+For the most universal sharing, host it online (GitHub Pages, Netlify, Vercel).

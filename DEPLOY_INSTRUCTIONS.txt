@@ -1,0 +1,20 @@
+Hosting-ready version:
+
+- Main file: index-online.html
+- Keep the entire folder together: photos/, Birthday.mp3, index-online.html
+
+How to deploy:
+1. Upload the whole Birthday-Paglu-Premium folder to GitHub Pages, Netlify, or Vercel.
+2. Make sure the site root points to this folder.
+3. Open the public URL in any phone browser.
+
+Example public URL:
+https://yourusername.github.io/Birthday-Paglu-Premium/index-online.html
+
+If the site is uploaded as root, then use:
+https://yourusername.github.io/index-online.html
+
+Important:
+- Do not open the file directly from a phone file manager.
+- Keep the relative paths exactly as they are.
+- The music and photo files must stay in the same folder structure.
